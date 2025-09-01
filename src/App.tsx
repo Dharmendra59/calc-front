@@ -5,7 +5,7 @@ import { MantineProvider } from "@mantine/core";
 import Home from "./screens/home";
 
 import '@/index.css'
-import path from "path";
+
 
 const paths = [
   {
